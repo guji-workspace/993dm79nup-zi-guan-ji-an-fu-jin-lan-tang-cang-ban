@@ -5,7 +5,7 @@ title: 字貫（清乾隆四十年吉安府金蘭堂藏板）
 ws_repo: guji-workspace/993dm79nup-zi-guan-ji-an-fu-jin-lan-tang-cang-ban
 project: ZG（账号B）
 goal: v0.1
-vols: {total: null, registered: "", pages: null}
+vols: {total: 40, registered: "01,02", pages: 2800}
 source:
   root: commons            # commons | ia | 其他；云会话连 Commons 429 时见 guji-agent 的 1-新书启动/常见坑
   files: []
@@ -19,11 +19,11 @@ approvals:
 # 开书授权（范围只限本书），见 guji-agent skill guji-new-book 第 3 节
 steps:
   1a:                      # 元数据
-    book_index: {status: pending}
+    book_index: {status: done, on: 2026-12-19, note: "Book 993dm79nup 已挂內閣文庫 provenance、commons 40册资源、nat-archives-jp；check_schema 0 错"}
     version_choice: {status: done, on: 2026-12-19, note: "用户12-18确认内閣文庫経048-0003初刊本；无参校本"}
   1b:                      # 开仓
     ws_repo: {status: done, on: 2026-12-19, note: "guji start new 生成初始文件"}
-    db_init: {status: pending, note: "要先有最小 books/<册>.yaml；db init 之后立刻写 glyph_store/meta.jsonl 的 book_edition"}
+    db_init: {status: done, on: 2026-12-19, done_note: "db init+push --with-glyph 完成", note: "要先有最小 books/<册>.yaml；db init 之后立刻写 glyph_store/meta.jsonl 的 book_edition"}
     code_k1: {status: pending, note: "code/{code.yaml,defaults.yaml,samples.yaml} 加 k1 release"}
     jobs_registry: {status: pending, note: "`job submit` 在 WS_REPOS 没登记时会按本机书仓的 origin 或 gh 搜索自动补 ws_repo（找不到才报）；bench 同走 jobs.spec.ws_repo_of 自动找，不必手工登记；仓里要提交 .central.json"}
   1c:                      # 原图与书影
