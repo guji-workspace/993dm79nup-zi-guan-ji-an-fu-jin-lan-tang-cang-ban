@@ -8,7 +8,8 @@ PROMPT="""这是清代刻本字书《字貫》里切出的 {n} 个单字格（�
 - ok：就是「{pre}」（同一个字的刻本写法也算 ok；只差异体字码位，如 爲/為、强/強 这类不同码位，算 other 并写出图上字形对应的字）；
 - other：清楚地是另一个字，char 写出那个字；
 - unsure：看不清或拿不准；
-- bad：格子切坏（只有半个字、两个字挤在一格、空白、只有框线／笔画碎片、标点圈点）。
+- bad：格子切坏（只有半个字、两个字挤在一格、空白、只有框线／笔画碎片、标点圈点），或者整个字被一个圆圈／方框圈住（圈字不算普通字形）。
+如果「{pre}」是生僻字，要逐个部件核对，不要因为大体轮廓像就判 ok；常见字下面多一道横线（书名线、下划线）时按常见字判 other。
 宁可 unsure 也不要猜。char 在 ok 时写「{pre}」，unsure/bad 时写空串。每个编号都要给一条。"""
 def one(m):
     out=m['sheet'].replace('.png','.json')
@@ -24,7 +25,7 @@ def one(m):
     res=json.loads(next(b.text for b in r.content if b.type=="text"))
     json.dump({**m,'res':res['cells']},open(out,'w'),ensure_ascii=False); return out,'ok'
 man=json.load(open(sys.argv[1]))
-with cf.ThreadPoolExecutor(4) as ex:
+with cf.ThreadPoolExecutor(6) as ex:
     for f in cf.as_completed([ex.submit(one,m) for m in man]):
         try: print(*f.result(),flush=True)
         except Exception as e: print('ERR',e,flush=True)
