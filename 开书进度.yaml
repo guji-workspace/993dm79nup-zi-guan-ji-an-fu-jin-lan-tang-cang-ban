@@ -5,7 +5,7 @@ title: 字貫（清乾隆四十年吉安府金蘭堂藏板）
 ws_repo: guji-workspace/993dm79nup-zi-guan-ji-an-fu-jin-lan-tang-cang-ban
 project: ZG（账号B）
 goal: v0.1
-vols: {total: 40, registered: "01,02", pages: 2800}
+vols: {total: 40, registered: "01,02,10", pages: 2800}
 source:
   root: commons            # commons | ia | 其他；云会话连 Commons 429 时见 guji-agent 的 1-新书启动/常见坑
   files: []
