@@ -5,3 +5,8 @@ id: 993dm79nup
 # glyph_lib:
 #   borrow:
 #     - {from: <借库书 id>, scope: human+auto}
+
+# 12-20 借康熙字典武英殿本（988mhdsvsz）：同为清内府/坊刻字书体例，宋体刻字，最近的同族；沙箱首跑看放行后再定
+glyph_lib:
+  borrow:
+    - {from: 988mhdsvsz, scope: human+auto}
