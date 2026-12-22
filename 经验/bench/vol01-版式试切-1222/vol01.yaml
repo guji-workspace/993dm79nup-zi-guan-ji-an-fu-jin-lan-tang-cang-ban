@@ -1,0 +1,42 @@
+# 字貫 第1册（卷首：书名页、自序、凡例、总目、检字总目、检字表等）。内閣文庫 経048-0003 册1。
+# 页型分段（p1–105 已看图；见书仓 经验/开书经验.md）：色卡/封面/书名页/空白 skip；其余先全自估列数，看叠图再逐段给 cols/pitch
+title: "字貫 第1冊"
+raw_dir: data_full/01
+raw_pattern: "{page}.png"
+dev_set: [6, 16, 27, 45, 60, 90]
+cv_version: "0.12.7"   # 12-22 册1 先行：与册10 同版同参数（不开 col_pins）
+layout: free
+layout_hints:
+  1-3: skip         # 色卡、封面、书名页
+  39: skip          # 空白
+  4-12: {blocks: [{cols: 9, fmt: plain}, {kind: skip}, {kind: skip}]}      # 自序：整段大字，无夹注
+  14-21: {blocks: [{cols: 9, fmt: mixed}, {kind: skip}, {kind: skip}]}     # 凡例：大字夹小注
+  32-38: {blocks: [{cols: 9, fmt: mixed}, {kind: skip}, {kind: skip}]}     # 跋文类
+  138-140: skip     # 138 衬页空白、139 封底、140 空（12-20 看图核过）
+  13: {blocks: [{cols: 9, fmt: plain}, {kind: skip}, {kind: skip}]}      # 12-22 序末（同自序）
+  22-23: {blocks: [{cols: 9, fmt: mixed}, {kind: skip}, {kind: skip}]}   # 12-22 凡例末（聖諱、廟諱）
+  24-29: {blocks: [{fmt: mixed, ruled: true}, {kind: skip}, {kind: skip}]}   # 12-22 试：总目、韵目（有界栏）
+  30-31: {blocks: [{cols: 9, fmt: plain}, {kind: skip}, {kind: skip}]}   # 12-22 试：参阅姓氏
+  40-53: {blocks: [{cols: 9, fmt: plain}, {kind: skip}, {kind: skip}]}   # 12-22 试：检字总目、检字凡例
+  54-115: {blocks: [{pitch: 194, fmt: mixed}, {kind: skip}, {kind: skip}]}   # 12-22 试：检字表 约10列（字＋单字双行「X部」注），列数按块宽自估
+  116-137: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}   # 12-22 辨似：与正文同 8 列
+  # 54–115 检字表（按笔画，字旁带小「部」注；113–115 表尾有竖界行、疏），116–137 辨似（字头带双行小注，密排）：待 CV 评估，暂不给参数
+  # 12-22 版块检测取错叶（框到对页或天头）的页，按本页框线给 box（原图像素左上原点）：
+  6: {blocks: [{box: [973, 827, 2908, 3621], cols: 9, fmt: plain}]}
+  15: {blocks: [{box: [65, 869, 2000, 3631], cols: 9, fmt: mixed}]}
+  17: {blocks: [{box: [63, 834, 1998, 3637], cols: 9, fmt: mixed}]}
+  28: {blocks: [{box: [977, 854, 2912, 3652], fmt: mixed, ruled: true}]}
+  29: {blocks: [{box: [43, 850, 1978, 3637], fmt: mixed, ruled: true}]}
+  36: {blocks: [{box: [977, 887, 2912, 3632], cols: 9, fmt: mixed}]}
+  102: {blocks: [{box: [974, 957, 2909, 3650], pitch: 194, fmt: mixed}]}
+  120: {blocks: [{box: [985, 897, 2920, 3648], cols: 8, pitch: 242, fmt: mixed}]}
+params:
+  seed_admit:
+    no_ref_params: {solo_5b_cov: 0.95, solo_5b_min_n: 1, use_context: false, group_flow: []}  # 同册2/册10
+    solo_5b_scope: no_ref
+  block_detect: {banxin: odd_right, banxin_max: 320}
+  column_trace: {grid_width: [0.9, 1.1], grid_fixed_tol: 0.06, grid_snap_gap: 0.2}  # 同册10
+  cell_cut: {flat_fix: true, end_line_w: 0.45, em_ac: true, seam_vr: 0.22}  # 同册10
+  free_to_cells: {flat_blank: true}
+  cell_shrink:
+    inner_frame_cut: false

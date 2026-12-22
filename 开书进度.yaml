@@ -41,6 +41,6 @@ steps:
     row_layout: {status: pending, note: "按页行款：expected_cols_pages 与 chars_per_line_pages 都核，列数字数各抽页叠图看；边列宽（<中位数 80% 报）"}
     checkup: {status: pending, note: "合格标准：cut_gate 无整页拒、按页碎格数无异常页；用户定目标人审率"}
   1f:                      # 先行册试跑与冷启动
-    borrow_run: {status: in_progress, note: "先行册=册10（12-21 用户：一册做好再往前推）。借康熙殿本库首跑到 char_decide，放行 18.8%（含 AI 预判入库）。12-21 无金标切分验收第一轮 80 列盲标 agree 3/80，未过闸，算法问题已交 CV2，见 经验/bench/vol10-盲标80列-1221/；切分过闸前不出快审页"}
+    borrow_run: {status: in_progress, note: "12-22 用户：「怎么又跑到第10册了？第一第二册做好了吗？要慢慢推行。」改为按册序：先行册=册1，册1 过 guji-agent 标准前不碰册2；册10 停在现状（钉列试点留 经验/bench/vol10-钉列试点-1222/）。册1 12-22 补齐全册页型与 layout_hints、cv 0.12.7 试切到 cell_shrink（经验/bench/vol01-版式试切-1222/），版心并块 36 页、界栏页、检字表大小字、韵目页交 CV2；等 v0.12.15 正式版重切再做切分验收。之前册10 记录：放行 18.8%，80 列盲标 agree 3/80 未过闸"}
     glyph_review: {status: pending}
     book_text_entry: {status: pending, note: "首次出包前建 book-text 条目骨架，再 u_migrate、uid init；首发前 GUJI_AUTO_ONLINE_LISTS=0"}
