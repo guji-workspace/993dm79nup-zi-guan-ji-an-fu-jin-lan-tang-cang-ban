@@ -1,0 +1,77 @@
+{
+ "summary": {
+  "columns": 6,
+  "scored": 6,
+  "agree": 5,
+  "cut_diff": 1,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 0,
+  "skip": 0,
+  "agree_rate": 0.833,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "33:5",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "112:7",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "133:2",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "cut_diff",
+   "diff": [
+    {
+     "seg": 0,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "cut_diff",
+     "n_ai": 21,
+     "n_ref": 21,
+     "max_inner_dev": 0.422
+    },
+    {
+     "seg": 0,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "cut_diff",
+     "n_ai": 21,
+     "n_ref": 21,
+     "max_inner_dev": 0.504
+    }
+   ]
+  },
+  {
+   "key": "112:1",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "128:8",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "203:3",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  }
+ ]
+}
