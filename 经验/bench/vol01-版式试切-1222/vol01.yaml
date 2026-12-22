@@ -4,7 +4,7 @@ title: "字貫 第1冊"
 raw_dir: data_full/01
 raw_pattern: "{page}.png"
 dev_set: [6, 16, 27, 45, 60, 90]
-cv_version: "0.12.7"   # 12-22 册1 先行：与册10 同版同参数（不开 col_pins）
+cv_version: "0.12.15"   # 12-22 册1 先行试切（CV0：本地试、不推库）；此前 0.12.7
 layout: free
 layout_hints:
   1-3: skip         # 色卡、封面、书名页
@@ -25,7 +25,9 @@ layout_hints:
   6: {blocks: [{box: [973, 827, 2908, 3621], cols: 9, fmt: plain}]}
   15: {blocks: [{box: [65, 869, 2000, 3631], cols: 9, fmt: mixed}]}
   17: {blocks: [{box: [63, 834, 1998, 3637], cols: 9, fmt: mixed}]}
-  28: {blocks: [{box: [977, 854, 2912, 3652], fmt: mixed, ruled: true}]}
+  28: {blocks: [{box: [962, 840, 2511, 3650], cols: 8, pitch: 194, fmt: mixed, ruled: true}, {box: [2511, 840, 2938, 3650], cols: 2, fmt: mixed}]}   # 12-22 晚：左 8 列界栏韵目、右 2 列标题＋夹注（按本页界线量）
+  30: {blocks: [{box: [2312, 840, 2930, 3650], cols: 3, fmt: mixed}, {box: [965, 840, 2312, 3650], cols: 7, fmt: mixed}]}   # 12-22 晚：右 3 列入声韵目、左 7 列参阅姓氏
+  51: skip          # 12-22 晚：空白背面（透字）
   29: {blocks: [{box: [43, 850, 1978, 3637], fmt: mixed, ruled: true}]}
   36: {blocks: [{box: [977, 887, 2912, 3632], cols: 9, fmt: mixed}]}
   102: {blocks: [{box: [974, 957, 2909, 3650], pitch: 194, fmt: mixed}]}
@@ -34,7 +36,7 @@ params:
   seed_admit:
     no_ref_params: {solo_5b_cov: 0.95, solo_5b_min_n: 1, use_context: false, group_flow: []}  # 同册2/册10
     solo_5b_scope: no_ref
-  block_detect: {banxin: odd_right, banxin_max: 320}
+  block_detect: {banxin: odd_right, banxin_min: 95, banxin_max: 320, banxin_gap_max: 320}  # 12-22 CV2：banxin_min 缺省 20 会把框内侧线当版心
   column_trace: {grid_width: [0.9, 1.1], grid_fixed_tol: 0.06, grid_snap_gap: 0.2}  # 同册10
   cell_cut: {flat_fix: true, end_line_w: 0.45, em_ac: true, seam_vr: 0.22}  # 同册10
   free_to_cells: {flat_blank: true}
