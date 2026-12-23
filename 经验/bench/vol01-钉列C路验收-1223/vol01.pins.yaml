@@ -11,14 +11,14 @@ layout_hints:
   39: skip          # 空白
   4-12: {blocks: [{cols: 8, pitch: 242, fmt: plain}, {kind: skip}, {kind: skip}]}      # 自序：整段大字，无夹注  # 12-23 对原图数过：8 列
   14-19: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}     # 凡例：大字夹小注  # 12-23 对原图数过：8 列
-  20: {blocks: [{cols: 8, pitch: 242, fmt: mixed, ruled: true}, {kind: skip}, {kind: skip}]}   # 12-23 有界栏：标 ruled（配 ocr_ruled）验收列 +3/−1；19 标了退一列，不标
+  20: {blocks: [{box: [978, 802, 2842, 3645], cols: 8, pitch: 242, fmt: mixed, ruled: true}]}   # 12-23 晚：box 去掉左边版心（20:9 版心成列）   # 12-23 有界栏：标 ruled（配 ocr_ruled）验收列 +3/−1；19 标了退一列，不标
   21: {blocks: [{cols: 9, pitch: 215, fmt: mixed, ruled: true}, {kind: skip}, {kind: skip}]}     # 12-23 凡例末（界栏空行）：8 列反而压缝，按 CV2 保持 9；标 ruled 验收列 +5
   32-37: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}     # 跋文类  # 12-23 对原图数过：8 列
   38: {blocks: [{box: [1983, 865, 2908, 3606], cols: 4, fmt: mixed}]}   # 12-23 跋末页：只圈有字的 4 列（CV2 量），空白处不再出列     # 12-23 跋末页（王錫侯跋）字距约 220，9 列
   138-140: skip     # 138 衬页空白、139 封底、140 空（12-20 看图核过）
-  13: {blocks: [{box: [506, 674, 2030, 3605], cols: 6, fmt: plain}]}   # 12-23 序末：左边空白、印章不出列，box 只圈有字的 6 列（CV2 量）      # 12-22 序末（同自序）  # 12-23 对原图数过：8 列
+  13: {blocks: [{box: [770, 674, 2030, 3605], cols: 5, fmt: plain}]}   # 12-23 晚：再去掉只有印章的左列（13:6）   # 12-23 序末：左边空白、印章不出列，box 只圈有字的 6 列（CV2 量）      # 12-22 序末（同自序）  # 12-23 对原图数过：8 列
   22: {blocks: [{cols: 8, pitch: 242, fmt: mixed, ruled: true}, {kind: skip}, {kind: skip}]}   # 12-23 聖諱：对原图数过 8 列
-  23: {blocks: [{cols: 9, pitch: 215, fmt: mixed, ruled: true}, {kind: skip}, {kind: skip}]}   # 12-23 廟諱：8 列反而压缝，按 CV2 保持 9
+  23: {blocks: [{box: [770, 866, 2006, 3680], cols: 5, fmt: mixed, ruled: true}]}   # 12-23 晚：box 只圈有字的 5 列（23:8、23:9 界栏碎格）   # 12-23 廟諱：8 列反而压缝，按 CV2 保持 9
   24-29: {blocks: [{fmt: mixed, ruled: true}, {kind: skip}, {kind: skip}]}   # 12-22 试：总目、韵目（有界栏）
   30-31: {blocks: [{cols: 9, pitch: 215, fmt: plain}, {kind: skip}, {kind: skip}]}   # 12-22 试：参阅姓氏（31 人名列不齐，未改）
   40-53: {blocks: [{cols: 10, pitch: 194, fmt: plain}, {kind: skip}, {kind: skip}]}   # 12-22 试：检字总目、检字凡例  # 12-23 对原图数过：10 列
