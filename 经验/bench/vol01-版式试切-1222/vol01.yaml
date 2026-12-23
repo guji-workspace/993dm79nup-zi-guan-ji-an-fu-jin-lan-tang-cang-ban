@@ -9,27 +9,30 @@ layout: free
 layout_hints:
   1-3: skip         # 色卡、封面、书名页
   39: skip          # 空白
-  4-12: {blocks: [{cols: 9, fmt: plain}, {kind: skip}, {kind: skip}]}      # 自序：整段大字，无夹注
-  14-21: {blocks: [{cols: 9, fmt: mixed}, {kind: skip}, {kind: skip}]}     # 凡例：大字夹小注
-  32-38: {blocks: [{cols: 9, fmt: mixed}, {kind: skip}, {kind: skip}]}     # 跋文类
+  4-12: {blocks: [{cols: 8, pitch: 242, fmt: plain}, {kind: skip}, {kind: skip}]}      # 自序：整段大字，无夹注  # 12-23 对原图数过：8 列
+  14-20: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}     # 凡例：大字夹小注  # 12-23 对原图数过：8 列
+  21: {blocks: [{cols: 9, fmt: mixed}, {kind: skip}, {kind: skip}]}     # 12-23 凡例末（界栏空行）：8 列反而压缝，按 CV2 保持 9
+  32-37: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}     # 跋文类  # 12-23 对原图数过：8 列
+  38: {blocks: [{cols: 9, fmt: mixed}, {kind: skip}, {kind: skip}]}     # 12-23 跋末页（王錫侯跋）字距约 220，9 列
   138-140: skip     # 138 衬页空白、139 封底、140 空（12-20 看图核过）
-  13: {blocks: [{cols: 9, fmt: plain}, {kind: skip}, {kind: skip}]}      # 12-22 序末（同自序）
-  22-23: {blocks: [{cols: 9, fmt: mixed}, {kind: skip}, {kind: skip}]}   # 12-22 凡例末（聖諱、廟諱）
+  13: {blocks: [{cols: 8, pitch: 242, fmt: plain}, {kind: skip}, {kind: skip}]}      # 12-22 序末（同自序）  # 12-23 对原图数过：8 列
+  22: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}   # 12-23 聖諱：对原图数过 8 列
+  23: {blocks: [{cols: 9, fmt: mixed}, {kind: skip}, {kind: skip}]}   # 12-23 廟諱：8 列反而压缝，按 CV2 保持 9
   24-29: {blocks: [{fmt: mixed, ruled: true}, {kind: skip}, {kind: skip}]}   # 12-22 试：总目、韵目（有界栏）
-  30-31: {blocks: [{cols: 9, fmt: plain}, {kind: skip}, {kind: skip}]}   # 12-22 试：参阅姓氏
-  40-53: {blocks: [{cols: 9, fmt: plain}, {kind: skip}, {kind: skip}]}   # 12-22 试：检字总目、检字凡例
+  30-31: {blocks: [{cols: 9, fmt: plain}, {kind: skip}, {kind: skip}]}   # 12-22 试：参阅姓氏（31 人名列不齐，未改）
+  40-53: {blocks: [{cols: 10, pitch: 194, fmt: plain}, {kind: skip}, {kind: skip}]}   # 12-22 试：检字总目、检字凡例  # 12-23 对原图数过：10 列
   54-115: {blocks: [{pitch: 194, fmt: mixed}, {kind: skip}, {kind: skip}]}   # 12-22 试：检字表 约10列（字＋单字双行「X部」注），列数按块宽自估
   116-137: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}   # 12-22 辨似：与正文同 8 列
   # 54–115 检字表（按笔画，字旁带小「部」注；113–115 表尾有竖界行、疏），116–137 辨似（字头带双行小注，密排）：待 CV 评估，暂不给参数
   # 12-22 版块检测取错叶（框到对页或天头）的页，按本页框线给 box（原图像素左上原点）：
-  6: {blocks: [{box: [973, 827, 2908, 3621], cols: 9, fmt: plain}]}
-  15: {blocks: [{box: [65, 869, 2000, 3631], cols: 9, fmt: mixed}]}
-  17: {blocks: [{box: [63, 834, 1998, 3637], cols: 9, fmt: mixed}]}
+  6: {blocks: [{box: [973, 827, 2908, 3621], cols: 8, pitch: 242, fmt: plain}]}  # 12-23 对原图数过：8 列
+  15: {blocks: [{box: [65, 869, 2000, 3631], cols: 8, pitch: 242, fmt: mixed}]}  # 12-23 对原图数过：8 列
+  17: {blocks: [{box: [63, 834, 1998, 3637], cols: 8, pitch: 242, fmt: mixed}]}  # 12-23 对原图数过：8 列
   28: {blocks: [{box: [962, 840, 2511, 3650], cols: 8, pitch: 194, fmt: mixed, ruled: true}, {box: [2511, 840, 2938, 3650], cols: 2, fmt: mixed}]}   # 12-22 晚：左 8 列界栏韵目、右 2 列标题＋夹注（按本页界线量）
   30: {blocks: [{box: [2312, 840, 2930, 3650], cols: 3, fmt: mixed}, {box: [965, 840, 2312, 3650], cols: 7, fmt: mixed}]}   # 12-22 晚：右 3 列入声韵目、左 7 列参阅姓氏
   51: skip          # 12-22 晚：空白背面（透字）
   29: {blocks: [{box: [43, 850, 1978, 3637], fmt: mixed, ruled: true}]}
-  36: {blocks: [{box: [977, 887, 2912, 3632], cols: 9, fmt: mixed}]}
+  36: {blocks: [{box: [977, 887, 2912, 3632], cols: 8, pitch: 242, fmt: mixed}]}  # 12-23 对原图数过：8 列
   102: {blocks: [{box: [974, 957, 2909, 3650], pitch: 194, fmt: mixed}]}
   120: {blocks: [{box: [985, 897, 2920, 3648], cols: 8, pitch: 242, fmt: mixed}]}
 params:
