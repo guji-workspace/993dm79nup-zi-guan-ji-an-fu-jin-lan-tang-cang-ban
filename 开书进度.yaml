@@ -44,3 +44,5 @@ steps:
     borrow_run: {status: in_progress, note: "12-22 用户：「怎么又跑到第10册了？第一第二册做好了吗？要慢慢推行。」改为按册序：先行册=册1，册1 过 guji-agent 标准前不碰册2；册10 停在现状（钉列试点留 经验/bench/vol10-钉列试点-1222/）。册1 12-22 补齐全册页型与 layout_hints、cv 0.12.7 试切到 cell_shrink（经验/bench/vol01-版式试切-1222/），版心并块 36 页、界栏页、检字表大小字、韵目页交 CV2；等 v0.12.15 正式版重切再做切分验收。之前册10 记录：放行 18.8%，80 列盲标 agree 3/80 未过闸"}
     glyph_review: {status: pending}
     book_text_entry: {status: pending, note: "首次出包前建 book-text 条目骨架，再 u_migrate、uid init；首发前 GUJI_AUTO_ONLINE_LISTS=0"}
+packs:   # 产物包（R2）
+  vol01: {label: cv0.12.19-c--g1-zg-free-accepted, on: 2026-12-23, main: auto, note: "只是给 CV0 做 A8 回放用的包。新册第一个包按规矩自动标了 main（G0 已授权），但它不是合格的正式包：2,940 格全部待审；只有自序、凡例、跋的切分过了验收，检字表、韵目、检字总目、辨似、参阅都没过。不要上站，不要落 book-text，不要当换包基线。vol01 从没上过站，标 main 不会自动 land（要 guji launch 才首发）。册1 定字做完出正式包时，再追加新的 main。"}
