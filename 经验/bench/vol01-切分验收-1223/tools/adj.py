@@ -6,7 +6,7 @@ A=load('A'); B=load('B')
 def img(key,out):
     p,c=map(int,key.split(':'))
     im=Image.open(f'/home/user/993dm79nup-zi-guan-ji-an-fu-jin-lan-tang-cang-ban/data_full/01/{p}.png').convert('RGB'); W=im.width
-    cols=json.load(open(f'/home/user/zg-acc/rs/row_segment/p{p:04d}.json'))['cells']['columns']
+    cols=json.load(open(__import__('os').environ.get('RS','/home/user/zg-acc/rs')+f'/row_segment/p{p:04d}.json'))['cells']['columns']
     col=[x for x in cols if x['col']==c][0]['cells']
     xs=[W-1-v for x in col for v in (x['quad_page'][0][0],x['quad_page'][1][0],x['quad_page'][2][0],x['quad_page'][3][0])]
     ys=[v[1] for x in col for v in x['quad_page']]

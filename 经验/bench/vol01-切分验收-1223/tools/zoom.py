@@ -6,7 +6,7 @@ A=load('A')
 def z(key,ya,yb,out):
     p,c=map(int,key.split(':'))
     im=Image.open(f'/home/user/993dm79nup-zi-guan-ji-an-fu-jin-lan-tang-cang-ban/data_full/01/{p}.png').convert('RGB'); W=im.width
-    col=[x for x in json.load(open(f'rs/row_segment/p{p:04d}.json'))['cells']['columns'] if x['col']==c][0]['cells']
+    col=[x for x in json.load(open(__import__('os').environ.get('RS','/home/user/zg-acc/rs')+f'/row_segment/p{p:04d}.json'))['cells']['columns'] if x['col']==c][0]['cells']
     xs=[W-1-v[0] for x in col for v in x['quad_page']]; x0,x1=int(min(xs))-20,int(max(xs))+20
     L=im.crop((x0,ya,x1,yb)); d=ImageDraw.Draw(L); w=L.width
     for x in col:

@@ -41,7 +41,7 @@ def cmp(sa,sr):
     return worst,det,None
 def prod(key,cache={}):
     p,c=map(int,key.split(':'))
-    if p not in cache: cache[p]=geom.load('pack:/home/user/zg-acc/rs','01',p)
+    if p not in cache: cache[p]=geom.load('pack:'+__import__('os').environ.get('RS','/home/user/zg-acc/rs'),'01',p)
     g=cache[p].get(c); return canon(g['segments']) if g else []
 if __name__=='__main__':
     A=load('A'); B=load('B'); S=json.load(open('/home/user/zg-acc/sample.json'))['layers']
