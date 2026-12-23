@@ -45,4 +45,4 @@ steps:
     glyph_review: {status: pending}
     book_text_entry: {status: pending, note: "首次出包前建 book-text 条目骨架，再 u_migrate、uid init；首发前 GUJI_AUTO_ONLINE_LISTS=0"}
 packs:   # 产物包（R2）
-  vol01: {label: cv0.12.19-c--g1-zg-free-accepted, on: 2026-12-23, main: auto, note: "只是给 CV0 做 A8 回放用的包。新册第一个包按规矩自动标了 main（G0 已授权），但它不是合格的正式包：2,940 格全部待审；只有自序、凡例、跋的切分过了验收，检字表、韵目、检字总目、辨似、参阅都没过。不要上站，不要落 book-text，不要当换包基线。vol01 从没上过站，标 main 不会自动 land（要 guji launch 才首发）。册1 定字做完出正式包时，再追加新的 main。"}
+  vol01: {label: cv0.12.19-c--g1-zg-free-accepted, on: 2026-12-23, main: auto, note: "只是给 CV0 做 A8 回放用的包。新册第一个包按规矩自动标了 main（G0 已授权），但它不是合格的正式包：2,940 格全部待审；只有自序、凡例、跋的切分过了验收，检字表、韵目、检字总目、辨似、参阅都没过。不要上站，不要落 book-text，不要当换包基线。vol01 从没上过站，标 main 不会自动 land（要 guji launch 才首发）。册1 定字做完出正式包时，再追加新的 main。", replay2: {label: cv0.12.19-c--g1-zg-free-accepted-2, on: 2026-12-23, main: "否（main 仍是上一个包）", note: "layout_hints 加了 8、10 页后，上一个包整册指纹过期。按 rev 3371126 的 yaml 把 p4–23、p32–38 重跑到 char_decide，切分与验收版逐字节相同，27 页各步新鲜；给 CV0 A8 回放用，口径同上，不上站。CV0 回放完之前不改册 yaml。"}}
