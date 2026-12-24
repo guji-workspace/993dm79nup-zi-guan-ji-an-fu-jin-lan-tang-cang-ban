@@ -1,0 +1,135 @@
+格号	通道	放行字	钉g1下定字（空＝待审）	首近邻刻例	via	cov
+vol01:12:5:8	match_solo	于	于	v2:vol10:54:4:11b	consensus:287	0.9904
+vol01:14:2:1	iron	一	𠂇	v2:vol01:9:6:11		0.9991
+vol01:14:3:6	match_solo	同	𠕑	v2:vol10:54:2:19b		0.9926
+vol01:14:6:1	iron	一	𠂇	v2:vol01:9:6:11		0.998
+vol01:14:6:7	match_solo	之	乏	v2:vol08:42:5:7b	consensus:532	0.991
+vol01:14:7:8	iron	人	个	v2:vol09:7:2:2a	near_shape:+1.31	0.9866
+vol01:14:7:16	iron	之	乏	v2:vol11:11:5:3b	consensus:532	0.9892
+vol01:15:1:9	iron	一	𠄔	v2:vol01:9:6:11		0.9984
+vol01:15:2:7	iron	一	𠂇	v2:vol01:9:6:11		0.997
+vol01:15:3:11	iron	人	人	v2:vol10:102:3:10a	near_shape:+1.36	0.9834
+vol01:15:4:4	iron	子	于	v2:vol10:20:2:19b		0.9859
+vol01:15:4:18	iron	不	𠀚	v2:vol07:89:2:18a	consensus:371	0.973
+vol01:15:5:12	iron	人	文	v2:vol02:186:5:22a	near_shape:+1.43	0.9898
+vol01:15:5:17	iron	人	人	v2:vol09:7:2:2a		0.9694
+vol01:15:5:18	iron	之	乏	v2:vol01:6:6:3	consensus:532	0.983
+vol01:15:6:12	iron	日	𦥑	v2:vol02:164:5:8b		0.9788
+vol01:15:7:9	iron	今	𠆤	v2:vol05:7:4:12b		0.9887
+vol01:16:2:3	match_solo	有	朾	v2:vol01:8:5:12	consensus:474	0.9902
+vol01:16:2:7	iron	文	攴	v2:vol01:7:6:6	consensus:374	0.9861
+vol01:16:2:12	match_solo	下	丅	v2:vol02:186:4:7b	consensus:362	0.9939
+vol01:16:2:15	match_solo	上	亠	v2:vol02:14:5:3a	consensus:408	0.9913
+vol01:16:4:8	match_solo	下	丅	v2:vol02:135:5:10a		0.9906
+vol01:16:4:9	iron	亦	示	v2:vol07:79:7:15b	consensus:347	0.9895
+vol01:16:4:11	match_solo	明	㣯	v2:vol02:142:2:4b	consensus:261	0.992
+vol01:16:5:15	match_solo	有	朾	v2:vol02:165:4:15b	consensus:474	0.9914
+vol01:16:6:1	match_solo	用	𠄗	v2:vol06:119:1:15b	consensus:106	0.9929
+vol01:16:7:1	iron	用	𠄗	v2:vol01:11:1:11	consensus:106	0.9842
+vol01:16:7:12	match_solo	有	朾	v2:vol10:46:5:4b	consensus:474	0.9913
+vol01:16:8:14	match_solo	用	𠄗	v2:vol01:11:1:11	consensus:106	0.9901
+vol01:17:2:1	iron	一	一	v2:vol02:120:7:13a		0.9992
+vol01:17:2:6	match_solo	用	𠄗	v2:vol10:41:8:14a	consensus:106	0.9929
+vol01:17:3:6	iron	一	𠂇	v2:vol01:9:6:11		0.9992
+vol01:17:3:9	match_solo	用	𠄗	v2:vol06:147:3:17a	consensus:106	0.9952
+vol01:17:4:4	iron	一	𠂇	v2:vol01:9:6:11		0.9986
+vol01:17:5:10	match_solo	則	别	v2:vol05:41:2:3a	consensus:321	0.9902
+vol01:17:5:11	match_solo	一	𠂇	v2:vol01:9:6:11		0.9975
+vol01:17:7:11	iron	文	攴	v2:vol12:54:6:21b		0.9875
+vol01:17:7:12	iron	一	士	v2:vol01:9:6:11		0.9984
+vol01:17:7:14	match_solo	以	𠄑	v2:vol02:138:3:6b	consensus:453	0.9911
+vol01:18:1:11	iron	天	夭	v2:vol02:21:3:7b		0.9878
+vol01:18:1:14	match_solo	一	彡	v2:vol02:120:7:13a		0.9914
+vol01:18:3:1	iron	一	亍	v2:vol01:9:6:11		0.9992
+vol01:18:3:6	match_solo	用	𠄗	v2:vol02:166:4:9b	consensus:106	0.993
+vol01:18:3:18	match_solo	用	𠄗	v2:vol06:147:3:17a	consensus:106	0.994
+vol01:18:6:1	iron	一	𠂇	v2:vol01:9:6:11		0.9993
+vol01:18:6:14	match_solo	理	鍾	v2:vol01:10:5:12	consensus:155	0.9909
+vol01:18:6:15	iron	上	亠	v2:vol06:125:5:4b	near_shape:+1.20	0.9783
+vol01:18:8:17	match_solo	可	呵	v2:vol01:11:4:10	consensus:195	0.9915
+vol01:19:2:10	iron	一	士	v2:vol02:88:8:8a		0.9867
+vol01:19:3:6	iron	曰	𦥑	v2:vol02:110:3:23a	consensus:51	0.9862
+vol01:19:3:14	iron	曰	𦥑	v2:vol02:103:3:18a		0.9877
+vol01:19:5:1	iron	一	一	v2:vol02:120:7:13a		0.9992
+vol01:19:6:16	match_solo	不	示	v2:vol02:94:8:6a	consensus:371	0.9905
+vol01:20:1:4	iron	大	太	v2:vol09:82:2:16a	near_shape:+0.98	0.9849
+vol01:20:3:10	iron	又	文	v2:vol06:33:3:18a		0.989
+vol01:20:3:11	iron	人	人	v2:vol08:105:4:16b	near_shape:+1.22	0.9953
+vol01:20:3:18	iron	人	人	v2:vol04:119:6:15a		0.9975
+vol01:20:5:15	match_solo	多	象	v2:vol07:106:3:4a	consensus:212	0.9902
+vol01:20:5:18	match_solo	一	𠂇	v2:vol01:9:6:11		0.9975
+vol01:21:2:1	iron	一	亠	v2:vol02:120:7:13a		0.998
+vol01:22:3:7	iron	天	禾	v2:vol12:48:5:16b	consensus:374	0.9886
+vol01:22:3:18	iron	下	丅	v2:vol02:135:5:10a	consensus:362	0.9935
+vol01:22:5:18	iron	天	禾	v2:vol09:21:8:3a	consensus:374	0.9877
+vol01:22:6:2	match_solo	不	示	v2:vol03:54:6:20a	consensus:371	0.9947
+vol01:22:7:8a	match_solo	不	𠀚	v2:vol12:72:3:9b	consensus:371	0.9955
+vol01:32:1:2	iron	下	丅	v2:vol02:104:3:21a	consensus:362	0.9853
+vol01:32:1:5	iron	之	乏	v2:vol02:126:2:4b	consensus:532	0.9863
+vol01:32:3:3	match_solo	十	子	v2:vol02:137:3:1b	consensus:126	0.9942
+vol01:32:3:11	match_solo	之	𠃉	v2:vol02:126:2:4b	consensus:532	0.9932
+vol01:32:3:12	match_solo	切	牣	v2:vol04:127:4:5a	consensus:280	0.9922
+vol01:32:3:13	match_solo	用	𠄗	v2:vol06:119:1:15b	consensus:106	0.9927
+vol01:32:3:18	match_solo	之	乏	v2:vol02:49:2:11a	consensus:532	0.9902
+vol01:32:6:17	match_solo	力	𠧤	v2:vol10:35:3:8a	consensus:45	0.9925
+vol01:32:8:2	match_solo	有	㣔	v2:vol02:164:3:16b		0.991
+vol01:32:8:3	iron	曰	𢎧	v2:vol02:103:3:18a	consensus:51	0.9872
+vol01:32:8:8	match_solo	子	于	v2:vol03:112:1:8a		0.9934
+vol01:33:1:6	iron	十	子	v2:vol05:62:4:23a	consensus:126	0.9781
+vol01:33:1:7	iron	一	𠂇	v2:vol01:9:6:11		0.9949
+vol01:33:1:8	match_solo	月	丌	v2:vol02:90:5:18b	consensus:161	0.9905
+vol01:33:1:15	iron	日	日	v2:vol02:56:2:17b	consensus:30	0.9906
+vol01:33:1:16	match_solo	元	元	v2:vol05:26:3:14a	consensus:215	0.9905
+vol01:33:2:5	match_solo	一	亍	v2:vol01:9:6:11		0.9984
+vol01:33:2:6	match_solo	力	木	v2:vol10:47:8:16b	consensus:45	0.9939
+vol01:33:5:13	iron	月	丌	v2:vol02:53:4:4a		0.9962
+vol01:33:5:16	iron	十	士	v2:vol05:93:8:2b	consensus:126	0.9777
+vol01:33:5:17	match_solo	月	丌	v2:vol02:135:4:24a	consensus:161	0.9927
+vol01:33:7:4	match_solo	之	乏	v2:vol02:126:2:4b	consensus:532	0.993
+vol01:34:1:2	iron	月	丌	v2:vol02:42:5:12a		0.9856
+vol01:34:2:1	iron	司	𢎧	v2:vol02:95:7:21b	consensus:87	0.9911
+vol01:34:2:2	match_solo	馬	跱	v2:vol06:91:7:14b		0.9915
+vol01:34:2:6	match_solo	及	矦	v2:vol02:89:2:23b		0.9918
+vol01:34:3:16	match_solo	月	丌	v2:vol03:6:5:14a	consensus:161	0.9909
+vol01:34:5:3	match_solo	王	襄	v2:vol10:38:7:12a		0.9912
+vol01:34:5:14	match_solo	有	朾	v2:vol01:9:6:2	consensus:474	0.9916
+vol01:34:6:1	iron	力	与	v2:vol10:35:1:9b	consensus:45	0.9815
+vol01:34:6:13	match_solo	不	示	v2:vol10:11:7:10a	consensus:371	0.992
+vol01:34:7:15	match_solo	月	丌	v2:vol01:13:4:9	consensus:161	0.995
+vol01:34:8:2	match_solo	之	乏	v2:vol02:126:2:4b	consensus:532	0.9928
+vol01:34:8:7	iron	之	乏	v2:vol06:140:8:9b	consensus:532	0.9881
+vol01:34:8:9	match_solo	同	𠕑	v2:vol04:20:6:15b	consensus:385	0.9936
+vol01:34:8:13	match_solo	王	𠄞	v2:vol01:13:5:2	consensus:198	0.99
+vol01:35:1:13	match_solo	于	亍	v2:vol11:38:8:1b		0.9929
+vol01:35:2:2	iron	又	文	v2:vol06:40:3:19b	consensus:304	0.9823
+vol01:35:2:6	match_solo	來	𠂲	v2:vol06:173:7:12b	consensus:38	0.9901
+vol01:35:6:11	match_solo	生	侼	v2:vol02:20:4:13b	consensus:215	0.9901
+vol01:35:7:11	iron	人	个	v2:vol02:127:5:10b		0.9854
+vol01:35:7:12	iron	口	口	v2:vol07:114:2:8a	consensus:11	0.9846
+vol01:35:7:18	iron	又	文	v2:vol06:38:2:20a	near_shape:+0.83	0.9888
+vol01:36:2:8	iron	又	文	v2:vol06:15:4:23b	near_shape:+0.87	0.9798
+vol01:36:3:9	match_solo	之	乏	v2:vol02:176:2:6a	consensus:532	0.9933
+vol01:36:3:17	match_solo	助	阞	v2:vol01:12:6:7		0.9908
+vol01:36:4:11	match_solo	不	示	v2:vol03:57:3:5a	consensus:371	0.9902
+vol01:36:5:9	match_solo	王	氐	v2:vol07:51:8:3a		0.9907
+vol01:36:5:15	match_solo	十	子	v2:vol02:135:8:8b	consensus:126	0.9927
+vol01:36:6:8	match_solo	月	丌	v2:vol02:90:5:18b	consensus:161	0.9948
+vol01:36:6:11	match_solo	不	示	v2:vol03:57:3:5a	consensus:371	0.9936
+vol01:37:1:4	iron	名	茗	v2:vol05:122:1:15b	consensus:319	0.9898
+vol01:37:1:8	iron	而	朚	v2:vol02:105:6:11a	consensus:423	0.993
+vol01:37:2:11	match_solo	字	孛	v2:vol08:44:2:14b		0.9907
+vol01:37:2:16	match_solo	子	于	v2:vol03:112:1:8a		0.9937
+vol01:37:5:16	iron	一	士	v2:vol01:9:6:11		0.998
+vol01:37:6:15	match_solo	之	乏	v2:vol06:87:1:5b	consensus:532	0.9945
+vol01:37:7:7	match_solo	之	乏	v2:vol02:176:2:6a	consensus:532	0.9912
+vol01:37:8:3	match_solo	月	丌	v2:vol02:190:5:2b	consensus:161	0.9941
+vol01:37:8:14	match_solo	在	彺	v2:vol06:139:4:5b	consensus:299	0.9904
+vol01:38:1:12	iron	有	朾	v2:vol02:164:3:16b	consensus:474	0.9888
+vol01:38:1:17	match_solo	之	乏	v2:vol02:126:2:4b	consensus:532	0.9943
+vol01:38:2:4	match_solo	可	玎	v2:vol04:96:3:9b	consensus:195	0.9933
+vol01:38:2:11	iron	又	文	v2:vol07:132:7:21b		0.9896
+vol01:38:2:19	match_solo	之	乏	v2:vol02:126:2:4b	consensus:532	0.992
+vol01:38:3:10	match_solo	十	㐄	v2:vol02:135:8:8b	consensus:126	0.9907
+vol01:38:4:2	iron	日	口	v2:vol02:56:7:19b		0.9856
+vol01:38:4:3	match_solo	王	𠂯	v2:vol01:13:5:2	consensus:198	0.9913
+vol01:38:4:6	match_solo	謹	饉	v2:vol01:13:5:8	consensus:17	0.9902
