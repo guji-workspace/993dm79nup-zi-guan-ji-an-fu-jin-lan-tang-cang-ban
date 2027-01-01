@@ -1,0 +1,112 @@
+[
+ {
+  "pred": 51,
+  "pred_span": 43,
+  "kx_span": 21,
+  "match": 10,
+  "P": 0.233,
+  "R": 0.476,
+  "book": "kx",
+  "p": 152,
+  "variant": "旧(粗细)"
+ },
+ {
+  "pred": 48,
+  "pred_span": 40,
+  "kx_span": 21,
+  "match": 10,
+  "P": 0.25,
+  "R": 0.476,
+  "book": "kx",
+  "p": 152,
+  "variant": "新(文法)"
+ },
+ {
+  "pred": 43,
+  "pred_span": 38,
+  "kx_span": 24,
+  "match": 10,
+  "P": 0.263,
+  "R": 0.417,
+  "book": "kx",
+  "p": 156,
+  "variant": "旧(粗细)"
+ },
+ {
+  "pred": 42,
+  "pred_span": 37,
+  "kx_span": 24,
+  "match": 10,
+  "P": 0.27,
+  "R": 0.417,
+  "book": "kx",
+  "p": 156,
+  "variant": "新(文法)"
+ },
+ {
+  "pred": 56,
+  "pred_span": 43,
+  "kx_span": 27,
+  "match": 9,
+  "P": 0.209,
+  "R": 0.333,
+  "book": "kx",
+  "p": 160,
+  "variant": "旧(粗细)"
+ },
+ {
+  "pred": 54,
+  "pred_span": 42,
+  "kx_span": 27,
+  "match": 9,
+  "P": 0.214,
+  "R": 0.333,
+  "book": "kx",
+  "p": 160,
+  "variant": "新(文法)"
+ },
+ {
+  "pred": 48,
+  "pred_span": 41,
+  "kx_span": 26,
+  "match": 9,
+  "P": 0.22,
+  "R": 0.346,
+  "book": "kx",
+  "p": 164,
+  "variant": "旧(粗细)"
+ },
+ {
+  "pred": 48,
+  "pred_span": 41,
+  "kx_span": 26,
+  "match": 9,
+  "P": 0.22,
+  "R": 0.346,
+  "book": "kx",
+  "p": 164,
+  "variant": "新(文法)"
+ },
+ {
+  "pred": 47,
+  "pred_span": 41,
+  "kx_span": 28,
+  "match": 11,
+  "P": 0.268,
+  "R": 0.393,
+  "book": "kx",
+  "p": 168,
+  "variant": "旧(粗细)"
+ },
+ {
+  "pred": 47,
+  "pred_span": 41,
+  "kx_span": 28,
+  "match": 11,
+  "P": 0.268,
+  "R": 0.393,
+  "book": "kx",
+  "p": 168,
+  "variant": "新(文法)"
+ }
+]
