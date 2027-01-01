@@ -1,0 +1,26 @@
+# 字貫 第9册（正文）。内閣文庫 経048-0003 册9。参数同册2/册10（自由版式、每半叶8大列）。
+title: "字貫 第9冊"
+raw_dir: data_full/09
+raw_pattern: "{page}.png"
+cv_version: "0.11.37"   # 同册2/册10，12-20
+layout: free
+layout_hints:
+  1-5: skip        # 色卡、封面、衬页、目录页（4 目录、5 空），12-21 看缩略图定
+  83-86: skip      # 卷末空叶、封底
+  1-400: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  # block_detect 把天头当正文块，人看图量框给 box（原图像素左上原点，版心除外），12-21
+  7: {blocks: [{box: [85, 878, 2052, 3632], cols: 8, pitch: 242, fmt: mixed}]}
+  35: {blocks: [{box: [66, 871, 2045, 3633], cols: 8, pitch: 242, fmt: mixed}]}
+  46: {blocks: [{box: [974, 848, 2922, 3599], cols: 8, pitch: 242, fmt: mixed}]}
+  54: {blocks: [{box: [970, 870, 2895, 3588], cols: 8, pitch: 242, fmt: mixed}]}
+  73: {blocks: [{box: [85, 895, 2025, 3620], cols: 8, pitch: 242, fmt: mixed}]}
+  77: {blocks: [{box: [62, 934, 2021, 3626], cols: 8, pitch: 242, fmt: mixed}]}
+  78: {blocks: [{box: [930, 894, 2904, 3604], cols: 8, pitch: 242, fmt: mixed}]}
+  79: {blocks: [{box: [62, 931, 2025, 3638], cols: 8, pitch: 242, fmt: mixed}]}
+page_kinds:
+  no_ref: ["1-86"]
+params:
+  seed_admit:
+    no_ref_params: {solo_5b_cov: 0.95, solo_5b_min_n: 1, use_context: false, group_flow: []}  # 同册2，12-20
+    solo_5b_scope: no_ref
+  block_detect: {banxin: odd_right, banxin_max: 320}

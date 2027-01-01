@@ -1,0 +1,48 @@
+# 字貫 第2册（正文，字书体例：大字字头＋双行小注，无界行）。内閣文庫 経048-0003 册2。
+title: "字貫 第2冊"
+raw_dir: data_full/02
+raw_pattern: "{page}.png"
+dev_set: [41, 42, 43, 120, 121, 160, 161]
+# 无界行自由版式（CV2 12-19 评估）；大列距 242＝两行小注；第二块是框下纸边，跳过
+cv_version: "0.11.37"   # 含 CV2 大字头拼字、列宽钉网格修、cell_cut.flat_fix（框顶线标 rule_seg=-1 配位后再丢、三拆一二并回），12-20
+layout: free
+layout_hints:
+  1-206: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}]}
+  1-5: skip       # 色卡、封面、衬页、职名页、目录页（走页型/职名，不同参数）
+  203-206: skip   # 卷末空白、封底
+  18: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  24: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  26: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  28: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  29: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  36: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  82: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  95: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  102: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  107: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  108: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  128: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  159: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  181: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  193: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  198: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  199: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  # 整页无大字头的页（人看 1 倍原图确认）标 plain；有字头的少字头页仍走 8 列 mixed（CV2 12-20）
+  43: {blocks: [{cols: 16, pitch: 121, fmt: plain}, {kind: skip}, {kind: skip}]}
+  144: {blocks: [{cols: 16, pitch: 121, fmt: plain}, {kind: skip}]}
+  11: {blocks: [{cols: 16, pitch: 121, fmt: plain}, {kind: skip}]}
+  84: {blocks: [{cols: 16, pitch: 121, fmt: plain}, {kind: skip}]}
+  85: {blocks: [{cols: 16, pitch: 121, fmt: plain}, {kind: skip}]}
+  130: {blocks: [{cols: 16, pitch: 121, fmt: plain}, {kind: skip}]}
+  92: {tree: {v: [3, 2], parts: [{cols: 10, pitch: 121, fmt: plain, kind: text}, {cols: 3, pitch: 242, fmt: mixed, kind: text}]}}   # CV2 12-20 版面树：右单行正文、左双行小注
+  197: {blocks: [{cols: 16, pitch: 121, fmt: plain}, {kind: skip}, {kind: skip}]}
+# 无参校本（用户 12-18 定）：整册按无参照页放行（脉经口径 solo_5b_cov 0.95 / min_n 1，暂定，待人裁回放）
+page_kinds:
+  no_ref: ["1-206"]
+params:
+  seed_admit:
+    no_ref_params: {solo_5b_cov: 0.95, solo_5b_min_n: 1, use_context: false, group_flow: []}  # 无参校本时上下文通道抽 80 格错 ~22 格（叶→卟、月→丌、民→氐、框线→丁/一），12-20 关
+    solo_5b_scope: no_ref
+  block_detect: {banxin: odd_right, banxin_max: 320}
+  # column_trace（已上移书层）# CV2 12-20，需 cv dev 197f5dab+
+  # cell_cut（已上移书层）# CV2 12-20，cv v0.11.35+

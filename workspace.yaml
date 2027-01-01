@@ -10,3 +10,4 @@ id: 993dm79nup
 glyph_lib:
   borrow:
     - {from: 988mhdsvsz, scope: human+auto}
+storage: git   # 书仓为真源（12-31）；去掉这行回 D1 模式

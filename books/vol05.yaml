@@ -1,0 +1,23 @@
+# 字貫 第5册（正文）。内閣文庫 経048-0003 册5。参数同册2/册10（自由版式、每半叶8大列）。
+title: "字貫 第5冊"
+raw_dir: data_full/05
+raw_pattern: "{page}.png"
+cv_version: "0.11.37"   # 同册2/册10，12-20
+layout: free
+layout_hints:
+  1-5: skip        # 色卡、封面、衬页、目录页（4 目录、5 目录背面空栏），12-20 看缩略图定
+  156-158: skip    # 卷末空栏、衬页、封底
+  1-400: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  # block_detect 把天头当正文块，按框线给 box（原图像素左上原点；x 由 block_detect 镜像换算，37/129 人看图量），12-21
+  37: {blocks: [{box: [20, 1070, 1985, 3628], cols: 8, pitch: 242, fmt: mixed}]}
+  73: {blocks: [{box: [67, 932, 1981, 3641], cols: 8, pitch: 242, fmt: mixed}]}
+  83: {blocks: [{box: [57, 962, 1976, 3633], cols: 8, pitch: 242, fmt: mixed}]}
+  111: {blocks: [{box: [59, 918, 1964, 3619], cols: 8, pitch: 242, fmt: mixed}]}
+  129: {blocks: [{box: [20, 875, 1985, 3632], cols: 8, pitch: 242, fmt: mixed}]}
+page_kinds:
+  no_ref: ["1-158"]
+params:
+  seed_admit:
+    no_ref_params: {solo_5b_cov: 0.95, solo_5b_min_n: 1, use_context: false, group_flow: []}  # 同册2，12-20
+    solo_5b_scope: no_ref
+  block_detect: {banxin: odd_right, banxin_max: 320}

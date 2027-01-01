@@ -1,0 +1,10 @@
+# 字貫书层缺省（12-24 CV2 开关清理 P1：册层 23/24 册重复写的同值上移）
+
+params:
+  column_trace:
+    grid_width: [0.9, 1.1]
+    grid_fixed_tol: 0.06
+  cell_cut:
+    flat_fix: true
+  cell_shrink:
+    inner_frame_cut: false

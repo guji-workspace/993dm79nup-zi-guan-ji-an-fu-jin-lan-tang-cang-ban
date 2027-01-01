@@ -1,0 +1,31 @@
+# 字貫 第10册（正文，字书体例）。内閣文庫 経048-0003 册10。参数同册2（自由版式、每半叶8大列）。
+title: "字貫 第10冊"
+raw_dir: data_full/10
+raw_pattern: "{page}.png"
+cv_version: "0.12.7"   # 12-21 升：CV2 定稿 end_line_w 0.45＋flat_blank；原注： 含 CV2 大字头拼字、列宽钉网格修、cell_cut.flat_fix（框顶线标 rule_seg=-1 配位后再丢、三拆一二并回），12-20
+layout: free
+layout_hints:
+  1-5: skip        # 色卡、封面、衬页、职名/目录页
+  136-140: skip    # 卷末空白、封底
+  1-400: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  # 整页无大字头（人看原图确认），CV2 12-20
+  79: {blocks: [{cols: 17, pitch: 121, fmt: plain}, {kind: skip}, {kind: skip}]}
+  90: {blocks: [{cols: 17, pitch: 121, fmt: plain}, {kind: skip}, {kind: skip}]}
+  # 整页无大字头（12-21 盲标 77:7、101:4 报整窗 4 条小字线；看整页原图确认无字头），CV2 12-21 建议
+  # 自动块框比 8×242 宽 140px，列窗边切进字线；CV2 12-21 量的真实 8 列文字 x 898–2874（原图左上原点）
+  34: {blocks: [{box: [898, 893, 2874, 3654], cols: 8, pitch: 242, fmt: mixed}]}
+  77: {blocks: [{cols: 17, pitch: 121, fmt: plain}, {kind: skip}, {kind: skip}]}
+  101: {blocks: [{cols: 17, pitch: 121, fmt: plain}, {kind: skip}, {kind: skip}]}
+  # 右块字头＋小注、左块整块单行正文：blocks＋box（原图像素左上原点，读序右块在前），CV2 12-20 试通
+  122: {blocks: [{box: [1691, 958, 2900, 3914], cols: 5, pitch: 242, fmt: mixed}, {box: [802, 958, 1691, 3914], cols: 7, pitch: 127, fmt: plain}]}
+  135: {blocks: [{box: [1575, 905, 2075, 3920], cols: 2, pitch: 242, fmt: mixed}, {box: [110, 905, 1575, 3920], cols: 12, pitch: 121, fmt: plain}]}
+page_kinds:
+  no_ref: ["1-140"]
+params:
+  seed_admit:
+    no_ref_params: {solo_5b_cov: 0.95, solo_5b_min_n: 1, use_context: false, group_flow: []}  # 同册2，12-20
+    solo_5b_scope: no_ref
+  block_detect: {banxin: odd_right, banxin_max: 320}
+  column_trace: {grid_snap_gap: 0.2}  # grid_snap_gap 12-21 v0.12.7 CV2  # CV2 12-20，需 cv dev 197f5dab+
+  cell_cut: {end_line_w: 0.45, em_ac: true, seam_vr: 0.22}  # 12-21 em_ac/seam_vr（v0.12.4，CV2）； CV2 12-20 flat_fix；12-21 end_line_w（v0.11.40+，CV2 定稿 0.45）
+  free_to_cells: {flat_blank: true}  # 12-21 CV2 定稿，v0.11.42+

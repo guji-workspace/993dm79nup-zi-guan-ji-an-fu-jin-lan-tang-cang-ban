@@ -1,0 +1,23 @@
+# 字貫 第19册（正文）。内閣文庫 経048-0003 册19。参数同册2/册10（自由版式、每半叶8大列）。
+title: "字貫 第19冊"
+raw_dir: data_full/19
+raw_pattern: "{page}.png"
+cv_version: "0.11.37"   # 同册2/册10，12-20
+layout: free
+layout_hints:
+  1-5: skip        # 色卡、封面、衬页、目录页（4–5 目录），12-21 看全册缩略图定
+  90-91: skip      # 卷二十一 鬼神目錄、空叶（透印）
+  154-156: skip    # 卷末衬页、封底
+  1-400: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  # block_detect 把天头当正文块，按框线给 box（原图像素左上原点，版心除外），12-21
+  7: {blocks: [{box: [99, 1019, 2022, 3685], cols: 8, pitch: 242, fmt: mixed}]}
+  70: {blocks: [{box: [973, 932, 2899, 3661], cols: 8, pitch: 242, fmt: mixed}]}
+  79: {blocks: [{box: [62, 935, 1965, 3637], cols: 8, pitch: 242, fmt: mixed}]}
+  148: {blocks: [{box: [1007, 951, 2929, 3656], cols: 8, pitch: 242, fmt: mixed}]}
+page_kinds:
+  no_ref: ["1-156"]
+params:
+  seed_admit:
+    no_ref_params: {solo_5b_cov: 0.95, solo_5b_min_n: 1, use_context: false, group_flow: []}  # 同册2，12-20
+    solo_5b_scope: no_ref
+  block_detect: {banxin: odd_right, banxin_max: 320}

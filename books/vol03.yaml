@@ -1,0 +1,20 @@
+# 字貫 第3册（正文，天文時令門卷二·地部起）。内閣文庫 経048-0003 册3。参数同册2/册10（自由版式、每半叶8大列）。
+title: "字貫 第3冊"
+raw_dir: data_full/03
+raw_pattern: "{page}.png"
+cv_version: "0.11.37"   # 同册2/册10，12-20
+layout: free
+layout_hints:
+  1-5: skip        # 色卡、封面、衬页、目录页（4 目录、5 目录背面空栏），12-20 看缩略图定
+  125-128: skip    # 卷末空栏、衬页、封底
+  1-400: {blocks: [{cols: 8, pitch: 242, fmt: mixed}, {kind: skip}, {kind: skip}]}
+  # block_detect 把框上天头当正文块（字只切出 2–7 格），按原图量框给 box（原图像素左上原点），12-20
+  31: {blocks: [{box: [20, 870, 1985, 3630], cols: 8, pitch: 242, fmt: mixed}]}
+  124: {blocks: [{box: [1075, 840, 2965, 3640], cols: 8, pitch: 242, fmt: mixed}]}
+page_kinds:
+  no_ref: ["1-128"]
+params:
+  seed_admit:
+    no_ref_params: {solo_5b_cov: 0.95, solo_5b_min_n: 1, use_context: false, group_flow: []}  # 同册2，12-20
+    solo_5b_scope: no_ref
+  block_detect: {banxin: odd_right, banxin_max: 320}
