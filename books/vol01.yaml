@@ -5,7 +5,7 @@ raw_dir: data_full/01
 raw_pattern: "{page}.png"
 dev_set: [6, 16, 27, 45, 60, 90]
 glyph_pin: 1   # 12-23 钉版库 g1：摘掉字貫自有 57,673 条 AI 刻例（名单 书仓 经验/字形库/字貫自有AI刻例-钉版库排除-1223.tsv，sha dbecf338），只留借康熙 human 1,733 条；册2 以后照此，不退回现库
-cv_version: "0.12.19"   # 12-23 晚升 v0.12.19（8337b1ea），切分步代码与 v0.12.17 同，27 页产物核过逐字节同
+cv_version: "0.12.64"   # 01-01 升 v0.12.64（655c2364，manager 0.8.251）：沙箱 43 页对 v0.12.19 核过，散文 3,040 格只 12 格框变（见 经验/册1正式升版步骤.md）；之前 12-23 晚 v0.12.19
 layout: free
 layout_hints:
   1-3: skip         # 色卡、封面、书名页
@@ -37,6 +37,8 @@ layout_hints:
   28: {blocks: [{box: [962, 840, 2511, 3650], cols: 8, pitch: 194, fmt: mixed, ruled: true}, {box: [2511, 840, 2938, 3650], cols: 2, fmt: mixed}]}   # 12-22 晚：左 8 列界栏韵目、右 2 列标题＋夹注（按本页界线量）
   30: {blocks: [{box: [2312, 840, 2930, 3650], cols: 3, fmt: mixed}, {box: [965, 840, 2312, 3650], cols: 7, fmt: mixed}]}   # 12-22 晚：右 3 列入声韵目、左 7 列参阅姓氏
   51: skip          # 12-22 晚：空白背面（透字）
+  31: {blocks: [{box: [50, 860, 1985, 3640], cols: 10, pitch: 194, fmt: mixed}]}   # 01-01：原图 10 列（郭、顏、王勳、王燾、劉泰、蕭、劉佐治、萬、王如瑗、男霖），9 列致 31:5 跨列（12-24 沙箱验）
+  50: {blocks: [{box: [1900, 900, 2960, 3680], cols: 5, pitch: 194, fmt: plain}]}   # 01-01：左 5 列空白只有界栏残墨，box 只圈右 5 列（12-24 沙箱验）
   29: {blocks: [{box: [43, 850, 1978, 3637], fmt: mixed, ruled: true}]}
   36: {blocks: [{box: [977, 887, 2912, 3632], cols: 8, pitch: 242, fmt: mixed}]}  # 12-23 对原图数过：8 列
   102: {blocks: [{box: [974, 957, 2909, 3650], pitch: 194, fmt: mixed}]}
@@ -52,3 +54,4 @@ params:
   column_trace: {grid_snap_gap: 0.2}  # 同册10
   cell_cut: {col_pins: true, ocr_ruled: true, end_line_w: 0.45, em_ac: true, seam_vr: 0.22}  # 同册10；ocr_ruled 只作用于 ruled 块（24–29、114–115），12-23 看过：28 变好、其余韵目页不变
   free_to_cells: {flat_blank: true}
+  cell_shrink: {ink_blob_empty: false}   # 01-01：凡例 17:3:10「●」不再当墨团判空（12-24 沙箱：63 页只多动这 1 格和辨似 129:1:13）

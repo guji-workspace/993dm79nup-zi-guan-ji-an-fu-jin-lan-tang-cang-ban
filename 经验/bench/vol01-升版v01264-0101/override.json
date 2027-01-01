@@ -1,0 +1,4 @@
+{"cv_version":"0.12.64",
+ "layout_hints":{"31":{"blocks":[{"box":[50,860,1985,3640],"cols":10,"pitch":194,"fmt":"mixed"}]},
+                 "50":{"blocks":[{"box":[1900,900,2960,3680],"cols":5,"pitch":194,"fmt":"plain"}]}},
+ "params":{"cell_shrink":{"ink_blob_empty":false}}}
