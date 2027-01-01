@@ -8,6 +8,7 @@ PROFILE={'jianzi':dict(ncols=10,pitch=194,Lfull=1.0,Lsmall=0.6,nozones=True),
 OCR=True
 BOLD=True
 GRAMMAR=True
+MODE2D=False
 KIND_SPLIT=115
 def kind_of(p): return 'jianzi' if p<=KIND_SPLIT else 'bianshi'
 
@@ -108,14 +109,19 @@ def run_page(p):
     top,bot=d['top'],d['bot']; out=[]
     for ci,(a,c) in enumerate(d['cols']):
         S=d['clean'][top+8:bot-8, a+9:c-9]
-        cells=run_col(S,c-a,pr)
+        if MODE2D and kind_of(p)=='bianshi':
+            import cc2d; cells=cc2d.seg_col2d(clean_strip(S),c-a,pr)
+        else:
+            cells=run_col(S,c-a,pr)
         for cl in cells:
             x0,y0,x1,y1=cl['box']; cl['box']=[int(x0+a+9),int(y0+top+8),int(x1+a+9),int(y1+top+8)]
             cl.pop('zone',None)
         out.append(dict(col=ci+1,x=[int(a),int(c)],cells=cells,Lf=pr['Lfull']*pr['pitch']))
     if kind_of(p)=='bianshi' and BOLD:
         lg=[]
-        if GRAMMAR==2:
+        if GRAMMAR==3:
+            import pairhead; pairhead.relabel(d['clean'],out,lg)
+        elif GRAMMAR==2:
             import grammar2; d['gram']=grammar2.relabel(d['im'],d['clean'],out,lg)
         elif GRAMMAR:
             from grammar import relabel_grammar; relabel_grammar(d['clean'],out,lg)
